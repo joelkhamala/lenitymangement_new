@@ -1,0 +1,8 @@
+{
+  "name": "lenity-website",
+  "private": true,
+  "description": "Pins the Node.js version Vercel uses to build the vercel-php runtime (PHP site; no npm dependencies).",
+  "engines": {
+    "node": "22.x"
+  }
+}
