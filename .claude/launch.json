@@ -2,10 +2,10 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "static-site",
-      "runtimeExecutable": "python",
-      "runtimeArgs": ["-m", "http.server", "8765", "--bind", "127.0.0.1"],
-      "port": 8765
+      "name": "php-site",
+      "runtimeExecutable": "C:/xampp/apache/bin/httpd.exe",
+      "runtimeArgs": ["-f", "C:/Users/Joel Khamala/Downloads/lenitymanagement_new/.claude/apache-dev.conf"],
+      "port": 8766
     }
   ]
 }
