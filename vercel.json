@@ -28,6 +28,7 @@
       "src": "/(?:includes|vendor|storage|api|\\.claude|\\.git)(?:/.*)?|/[^/]+\\.php|/(?:composer\\.(?:json|lock)|package\\.json|vercel\\.json|README\\.md|\\.htaccess|\\.gitignore|\\.vercelignore)",
       "dest": "/api/index.php"
     },
+    { "src": "/", "dest": "/api/index.php" },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/api/index.php" }
   ]
