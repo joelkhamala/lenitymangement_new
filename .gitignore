@@ -1,0 +1,11 @@
+# Dependencies (install with: composer install --no-dev)
+/vendor/
+
+# Server-specific secrets
+/includes/config.local.php
+
+# Local mail log / runtime files
+/storage/
+
+# Local tooling
+/.claude/
