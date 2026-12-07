@@ -22,7 +22,33 @@ server-side contact form that emails enquiries to laura@lenitymanagement.com.
 3. Configure mail (see below), then send a test from `/contact`.
 4. In Google Search Console, resubmit `https://lenitymanagement.com/sitemap.xml`.
 
-## Mail setup
+## Mail setup on Vercel (Resend)
+
+Vercel has no mail server, so the form sends through Resend's SMTP service.
+
+1. Create a Resend account and add the domain `lenitymanagement.com` under **Domains**.
+2. In GoDaddy DNS, add the records Resend shows: a DKIM `TXT` record
+   (`resend._domainkey`) plus an `MX` and an SPF `TXT` record on the `send` subdomain.
+   The root domain's MX and SPF stay as they are, so Microsoft 365 mail is unaffected.
+   Wait until Resend shows the domain as **Verified**. DKIM lets the messages pass the domain's
+   `p=reject` DMARC policy.
+3. In Resend, create an API key with **Sending access** for that domain.
+4. In Vercel, go to **Settings → Environment Variables** and add these for Production (and Preview if wanted):
+
+   | Name | Value |
+   |---|---|
+   | `LENITY_SMTP_HOST` | `smtp.resend.com` |
+   | `LENITY_SMTP_PORT` | `465` |
+   | `LENITY_SMTP_ENCRYPTION` | `ssl` |
+   | `LENITY_SMTP_USERNAME` | `resend` |
+   | `LENITY_SMTP_PASSWORD` | the API key (mark it **Sensitive**) |
+   | `LENITY_MAIL_FROM` | optional, e.g. `website@lenitymanagement.com`; defaults to `laura@lenitymanagement.com` |
+
+5. Redeploy, because environment variables apply only to new deployments. Then send a test from `/contact`.
+
+If sending fails, Vercel's **Logs** show the reason; search for `Contact form`.
+
+## Mail setup on cPanel
 
 The website is on GoDaddy cPanel hosting. Laura's inbox is **Microsoft 365**,
 not cPanel: the domain's MX points to `*.mail.protection.outlook.com`. The domain
