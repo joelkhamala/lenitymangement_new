@@ -1,8 +1,76 @@
 <!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us — Lenity Management</title>
+  <title>About Lenity Management | Our Mission &amp; Approach</title>
+  <meta name="description" content="How Lenity Management partners with boards, committees, members and residents to build resilient, well-governed organisations through trust and transparency.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+  <link rel="canonical" href="https://lenitymanagement.com/about.html">
+  <meta name="theme-color" content="#142B3B">
+  <meta name="author" content="Lenity Management">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Lenity Management">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="About Lenity Management | Our Mission &amp; Approach">
+  <meta property="og:description" content="How Lenity Management partners with boards, committees, members and residents to build resilient, well-governed organisations through trust and transparency.">
+  <meta property="og:url" content="https://lenitymanagement.com/about.html">
+  <meta property="og:image" content="https://lenitymanagement.com/assets/images/boardroom-leader-presenting.jpg">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1280">
+  <meta property="og:image:alt" content="Leader presenting to board members seated around a conference table">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About Lenity Management | Our Mission &amp; Approach">
+  <meta name="twitter:description" content="How Lenity Management partners with boards, committees, members and residents to build resilient, well-governed organisations through trust and transparency.">
+  <meta name="twitter:image" content="https://lenitymanagement.com/assets/images/boardroom-leader-presenting.jpg">
+  <meta name="twitter:image:alt" content="Leader presenting to board members seated around a conference table">
   <link rel="icon" type="image/png" href="assets/lenity-favicon.png">
+  <link rel="apple-touch-icon" href="assets/lenity-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="assets/images/boardroom-leader-presenting.jpg" fetchpriority="high">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://lenitymanagement.com/about.html#webpage",
+      "url": "https://lenitymanagement.com/about.html",
+      "name": "About Lenity Management | Our Mission & Approach",
+      "description": "How Lenity Management partners with boards, committees, members and residents to build resilient, well-governed organisations through trust and transparency.",
+      "isPartOf": {
+        "@id": "https://lenitymanagement.com/#website"
+      },
+      "about": {
+        "@id": "https://lenitymanagement.com/#organization"
+      },
+      "inLanguage": "en",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://lenitymanagement.com/assets/images/boardroom-leader-presenting.jpg",
+        "width": 1920,
+        "height": 1280
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://lenitymanagement.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://lenitymanagement.com/about.html"
+          }
+        ]
+      }
+    }
+  ]
+}
+  </script>
   <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
   <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
 globalThis.tailwind = globalThis.tailwind || {};
@@ -112,27 +180,92 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
     }
+
+    /* Page loader */
+    html.is-loading { overflow: hidden; }
+    #page-loader {
+      position: fixed; inset: 0; z-index: 9999;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 28px;
+      background: #F7F6F1;
+      transition: opacity 400ms ease, visibility 400ms ease;
+    }
+    #page-loader.is-hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    #page-loader img { width: 180px; height: auto; animation: loader-breathe 1.8s ease-in-out infinite; }
+    #page-loader .loader-track {
+      position: relative; width: 160px; height: 3px; overflow: hidden;
+      background: #E4E9E7; border-radius: 9999px;
+    }
+    #page-loader .loader-bar {
+      position: absolute; top: 0; left: 0; height: 100%; width: 40%;
+      background: #C7A878; border-radius: 9999px;
+      animation: loader-slide 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+    }
+    #page-loader .loader-sr {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+    }
+    @keyframes loader-slide { 0% { transform: translateX(-100%); } 100% { transform: translateX(250%); } }
+    @keyframes loader-breathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.7; } }
+    @media (prefers-reduced-motion: reduce) {
+      #page-loader img, #page-loader .loader-bar { animation: none; }
+      #page-loader .loader-bar { width: 100%; }
+    }
   </style>
+  <noscript><style>#page-loader { display: none !important; } html.is-loading { overflow: auto; }</style></noscript>
 </head>
 <body class="bg-surface text-on-surface font-body antialiased selection:bg-accent/30 selection:text-primary">
-  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <!-- Page Loader -->
+  <div id="page-loader" role="status" aria-live="polite">
+    <img src="assets/lenity-logo.png" alt="" width="300" height="102" decoding="async">
+    <div class="loader-track" aria-hidden="true"><div class="loader-bar"></div></div>
+    <span class="loader-sr">Loading Lenity Management&hellip;</span>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var loader = document.getElementById('page-loader');
+      if (!loader) return;
+      root.classList.add('is-loading');
+      var done = false;
+      function hide() {
+        if (done) return;
+        done = true;
+        root.classList.remove('is-loading');
+        loader.classList.add('is-hidden');
+        loader.setAttribute('aria-hidden', 'true');
+        window.setTimeout(function () {
+          if (loader.parentNode) loader.parentNode.removeChild(loader);
+        }, 450);
+      }
+      if (document.readyState === 'complete') {
+        hide();
+      } else {
+        window.addEventListener('load', hide, { once: true });
+        // Never block the page if a resource stalls.
+        window.setTimeout(hide, 5000);
+      }
+      // Restored from the back/forward cache: make sure it stays hidden.
+      window.addEventListener('pageshow', function (e) { if (e.persisted) hide(); });
+    })();
+  </script>
+  <div class="min-h-screen flex flex-col">
 
     <!-- Top Utility Bar -->
     <div class="hidden md:block bg-background border-b border-outline">
       <div class="max-w-7xl mx-auto px-page-margin flex items-center justify-between">
         <div class="flex items-center gap-gutter-lg py-gutter-xs">
-          <a href="about.html" class="font-label text-label-lg text-primary underline underline-offset-4 transition-colors duration-state-change" data-design-text-token="label-lg">About</a>
-          <a href="services.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
-          <a href="#approach" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Our Approach</a>
-          <a href="#mission-vision" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">Mission</a>
+          <a href="about.html" class="font-label text-label-lg text-primary underline underline-offset-4 transition-colors duration-state-change">About</a>
+          <a href="services.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Services</a>
+          <a href="#approach" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Our Approach</a>
+          <a href="#mission-vision" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">Mission</a>
         </div>
         <div class="flex items-center gap-gutter-lg bg-primary text-on-primary px-gutter-lg py-gutter-xs rounded-bl-lg">
-          <a href="mailto:laura@lenitymanagement.com" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-primary hover:underline" data-design-text-token="label-lg">
+          <a href="mailto:laura@lenitymanagement.com" class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-primary hover:underline">
             <span class="material-symbols-outlined text-[16px] text-accent" aria-hidden="true">mail</span>
             <span>laura@lenitymanagement.com</span>
           </a>
           <span class="text-on-primary/40" aria-hidden="true">|</span>
-          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-primary" data-design-text-token="label-lg">
+          <span class="inline-flex items-center gap-gutter-xs font-label text-label-lg text-on-primary">
             <span class="material-symbols-outlined text-[16px] text-accent" aria-hidden="true">public</span>
             <span>Global Operations</span>
           </span>
@@ -148,20 +281,18 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         </a>
 
         <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
-          <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Home</a>
-          <a href="about.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-accent py-1" data-design-text-token="label-lg">About</a>
-          <a href="services.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Services</a>
-          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1" data-design-text-token="label-lg">Contact</a>
+          <a href="index.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Home</a>
+          <a href="about.html" aria-current="page" class="font-label text-label-lg text-primary border-b-2 border-accent py-1">About</a>
+          <a href="services.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Services</a>
+          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change py-1">Contact</a>
         </nav>
 
         <div class="flex items-center gap-gutter-sm">
-          <!-- COMPONENT: button-primary -->
-          <a href="contact.html" class="hidden md:inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
-            <span data-design-text-token="label-lg">Schedule a Consultation</span>
+          <a href="contact.html" class="hidden md:inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+            <span>Schedule a Consultation</span>
           </a>
 
-          <!-- COMPONENT: button-icon -->
-          <button id="mobile-menu-toggle" class="md:hidden inline-flex items-center justify-center w-[44px] h-[44px] bg-surface text-primary border border-outline rounded-md transition-colors duration-state-change ease-state-change hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
+          <button id="mobile-menu-toggle" class="md:hidden inline-flex items-center justify-center w-[44px] h-[44px] bg-surface text-primary border border-outline rounded-md transition-colors duration-state-change ease-state-change hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
             <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
           </button>
         </div>
@@ -170,12 +301,12 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- Mobile Slide-Down Menu -->
       <div id="mobile-menu" class="hidden md:hidden border-t border-outline bg-surface px-page-margin py-gutter-lg">
         <nav aria-label="Mobile navigation" class="flex flex-col gap-gutter-md">
-          <a href="index.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs" data-design-text-token="label-lg">Home</a>
-          <a href="about.html" aria-current="page" class="font-label text-label-lg text-primary py-gutter-xs" data-design-text-token="label-lg">About</a>
-          <a href="services.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs" data-design-text-token="label-lg">Services</a>
-          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs" data-design-text-token="label-lg">Contact</a>
-          <a href="contact.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg mt-gutter-xs" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
-            <span data-design-text-token="label-lg">Schedule a Consultation</span>
+          <a href="index.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs">Home</a>
+          <a href="about.html" aria-current="page" class="font-label text-label-lg text-primary py-gutter-xs">About</a>
+          <a href="services.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs">Services</a>
+          <a href="contact.html" class="font-label text-label-lg text-on-surface-variant py-gutter-xs">Contact</a>
+          <a href="contact.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-lg py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg mt-gutter-xs">
+            <span>Schedule a Consultation</span>
           </a>
         </nav>
       </div>
@@ -185,14 +316,14 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
 
       <!-- 1. Editorial Page Hero -->
       <section class="relative overflow-hidden min-h-[380px] lg:min-h-[440px] flex items-center justify-center">
-        <img src="assets/images/boardroom-leader-presenting.jpg" alt="Leader presenting to board members seated around a conference table" class="absolute inset-0 w-full h-full object-cover">
+        <img src="assets/images/boardroom-leader-presenting.jpg" alt="Leader presenting to board members seated around a conference table" class="absolute inset-0 w-full h-full object-cover" width="1920" height="1280" fetchpriority="high" decoding="async">
         <div class="absolute inset-0 bg-primary/85" aria-hidden="true"></div>
         <div class="relative z-10 max-w-4xl mx-auto px-page-margin py-section text-center flex flex-col items-center gap-gutter-md">
-          <span class="font-label text-label-sm uppercase text-on-primary tracking-widest" data-design-text-token="label-sm">ABOUT LENITY MANAGEMENT</span>
-          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance" data-design-text-token="display-lg">
+          <span class="font-label text-label-sm uppercase text-on-primary tracking-widest">ABOUT LENITY MANAGEMENT</span>
+          <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-on-primary text-balance">
             Clarity through partnership.
           </h1>
-          <p class="font-body text-body-lg text-on-primary text-pretty max-w-2xl" data-design-text-token="body-lg">
+          <p class="font-body text-body-lg text-on-primary text-pretty max-w-2xl">
             An international management consultancy partnering with boards, committees, members, and residents to build resilient, well-governed organisations.
           </p>
         </div>
@@ -204,21 +335,21 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl lg:gap-12 items-center">
             <!-- Left 7 cols: Editorial Story -->
             <div class="lg:col-span-7 flex flex-col gap-gutter-md">
-              <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">WHO WE ARE</span>
-              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance" data-design-text-token="headline-lg">
+              <span class="font-label text-label-sm uppercase text-primary">WHO WE ARE</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary text-balance">
                 Behind every well-run organisation is a trusted management partner.
               </h2>
               <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg pt-gutter-xs">
-                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
                   Lenity Management Services is a professional management firm specialising in the administration and growth of professional associations, homeowners associations and member-governed communities.
                 </p>
-                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                <p class="font-body text-body-md text-on-surface-variant text-pretty">
                   We work behind the scenes to help governance structures function effectively, operations run smoothly and leadership teams make informed decisions—combining consultancy rigour with human warmth.
                 </p>
               </div>
               <div class="pt-gutter-sm">
-                <a href="services.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-xl py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2" data-component-id="button-primary" data-component-type="button" data-component-variant="primary">
-                  <span data-design-text-token="label-lg">Explore Our Services</span>
+                <a href="services.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-xl py-gutter-sm bg-primary text-on-primary rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+                  <span>Explore Our Services</span>
                 </a>
               </div>
             </div>
@@ -227,11 +358,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="lg:col-span-5 relative">
               <div class="absolute -bottom-3 -right-3 inset-0 border-2 border-accent rounded-xl -z-10" aria-hidden="true"></div>
               <div class="relative rounded-xl overflow-hidden shadow-md border border-outline bg-background">
-                <img src="assets/images/signing-documents.jpg" alt="Professionals reviewing and signing governance documents together" class="w-full h-[340px] lg:h-[380px] object-cover">
-                <!-- COMPONENT: card-glass -->
-                <div class="bg-surface/95 backdrop-blur-md border border-pure-white/80 rounded-lg px-gutter-md py-gutter-sm shadow-md absolute bottom-4 left-4 right-4 sm:right-auto flex items-center gap-gutter-sm" data-component-id="card-glass" data-component-type="card" data-component-variant="glass">
+                <img src="assets/images/signing-documents.jpg" alt="Professionals reviewing and signing governance documents together" class="w-full h-[340px] lg:h-[380px] object-cover" width="1200" height="800" loading="lazy" decoding="async">
+                <div class="bg-surface/95 backdrop-blur-md border border-pure-white/80 rounded-lg px-gutter-md py-gutter-sm shadow-md absolute bottom-4 left-4 right-4 sm:right-auto flex items-center gap-gutter-sm">
                   <span class="w-2.5 h-2.5 rounded-full bg-accent shrink-0" aria-hidden="true"></span>
-                  <span class="font-label text-label-lg text-primary" data-design-text-token="label-lg">People-focused consultancy</span>
+                  <span class="font-label text-label-lg text-primary">People-focused consultancy</span>
                 </div>
               </div>
             </div>
@@ -242,10 +372,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="border-t-2 border-accent pt-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm mb-gutter-xs">
                 <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">verified_user</span>
-                <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">01 • Integrity</span>
+                <span class="font-label text-label-sm uppercase text-primary">01 • Integrity</span>
               </div>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Trust, integrity &amp; accountability</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              <h3 class="font-headline text-title-lg text-primary">Trust, integrity &amp; accountability</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
                 Every decision, financial record, and board action is handled with ethical care and consistent follow-through.
               </p>
             </div>
@@ -253,10 +383,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="border-t-2 border-accent pt-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm mb-gutter-xs">
                 <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">account_balance</span>
-                <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">02 • Governance</span>
+                <span class="font-label text-label-sm uppercase text-primary">02 • Governance</span>
               </div>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Strong governance &amp; expertise</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              <h3 class="font-headline text-title-lg text-primary">Strong governance &amp; expertise</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
                 Clear bylaws, structured meeting facilitation, and dependable administrative operations that support boards with confidence.
               </p>
             </div>
@@ -264,10 +394,10 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             <div class="border-t-2 border-accent pt-gutter-md flex flex-col gap-gutter-xs">
               <div class="flex items-center gap-gutter-sm mb-gutter-xs">
                 <span class="material-symbols-outlined text-primary text-[22px]" aria-hidden="true">handshake</span>
-                <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">03 • Partnership</span>
+                <span class="font-label text-label-sm uppercase text-primary">03 • Partnership</span>
               </div>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Human, collaborative partnership</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+              <h3 class="font-headline text-title-lg text-primary">Human, collaborative partnership</h3>
+              <p class="font-body text-body-md text-on-surface-variant">
                 Working closely with boards, committees, members, and residents so everyone has clarity to move forward together.
               </p>
             </div>
@@ -279,35 +409,35 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="mission-vision" class="bg-surface py-section border-b border-outline">
         <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
           <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm">
-            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">OUR PURPOSE</span>
-            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary" data-design-text-token="headline-lg">
+            <span class="font-label text-label-sm uppercase text-primary">OUR PURPOSE</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">
               Mission &amp; Vision
             </h2>
             <span class="w-16 h-0.5 bg-accent" aria-hidden="true"></span>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
-            <article class="bg-background border border-outline rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated">
+            <article class="bg-background border border-outline rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md">
               <div>
                 <div class="w-12 h-12 rounded-full bg-primary text-accent flex items-center justify-center mb-gutter-md">
                   <span class="material-symbols-outlined text-[22px]" aria-hidden="true">compass_calibration</span>
                 </div>
-                <span class="font-label text-label-sm uppercase text-primary block mb-gutter-xs" data-design-text-token="label-sm">Mission</span>
-                <h3 class="font-headline text-headline-md text-primary mb-gutter-md" data-design-text-token="headline-md">Our Mission</h3>
-                <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                <span class="font-label text-label-sm uppercase text-primary block mb-gutter-xs">Mission</span>
+                <h3 class="font-headline text-headline-md text-primary mb-gutter-md">Our Mission</h3>
+                <p class="font-body text-body-lg text-on-surface-variant text-pretty">
                   To deliver dedicated, ethical, and transparent management services that strengthen governance, streamline operations, and empower associations and member-governed communities to serve their members with clarity and confidence.
                 </p>
               </div>
             </article>
 
-            <article class="bg-primary text-on-primary rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md" data-component-id="card-filled-navy" data-component-type="card" data-component-variant="filled">
+            <article class="bg-primary text-on-primary rounded-xl p-gutter-xl flex flex-col justify-between gap-gutter-md">
               <div>
                 <div class="w-12 h-12 rounded-full bg-accent text-on-accent flex items-center justify-center mb-gutter-md">
                   <span class="material-symbols-outlined text-[22px]" aria-hidden="true">visibility</span>
                 </div>
-                <span class="font-label text-label-sm uppercase text-accent block mb-gutter-xs" data-design-text-token="label-sm">Vision</span>
-                <h3 class="font-headline text-headline-md text-on-primary mb-gutter-md" data-design-text-token="headline-md">Our Vision</h3>
-                <p class="font-body text-body-lg text-on-primary/90 text-pretty" data-design-text-token="body-lg">
+                <span class="font-label text-label-sm uppercase text-accent block mb-gutter-xs">Vision</span>
+                <h3 class="font-headline text-headline-md text-on-primary mb-gutter-md">Our Vision</h3>
+                <p class="font-body text-body-lg text-on-primary/90 text-pretty">
                   To be the trusted international management partner behind resilient, well-governed organisations—where boards lead effectively, communities flourish, and sustainable growth is built on human partnership.
                 </p>
               </div>
@@ -320,42 +450,42 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <section id="approach" class="bg-background py-section border-b border-outline">
         <div class="max-w-7xl mx-auto px-page-margin flex flex-col gap-gutter-xl">
           <div class="text-center max-w-2xl mx-auto flex flex-col items-center gap-gutter-sm">
-            <span class="font-label text-label-sm uppercase text-primary" data-design-text-token="label-sm">HOW WE WORK</span>
-            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary" data-design-text-token="headline-lg">
+            <span class="font-label text-label-sm uppercase text-primary">HOW WE WORK</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary">
               Five Principles That Guide Us
             </h2>
             <span class="w-16 h-0.5 bg-accent" aria-hidden="true"></span>
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-lg items-stretch">
-            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm" data-component-id="card-principle" data-component-type="card" data-component-variant="elevated">
-              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center" data-design-text-token="label-sm">01</span>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Governance</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Clear roles, policies and accountability.</p>
+            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center">01</span>
+              <h3 class="font-headline text-title-lg text-primary">Governance</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Clear roles, policies and accountability.</p>
             </article>
 
-            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm" data-component-id="card-principle" data-component-type="card" data-component-variant="elevated">
-              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center" data-design-text-token="label-sm">02</span>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Transparency</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Open communication and reliable reporting.</p>
+            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center">02</span>
+              <h3 class="font-headline text-title-lg text-primary">Transparency</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Open communication and reliable reporting.</p>
             </article>
 
-            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm" data-component-id="card-principle" data-component-type="card" data-component-variant="elevated">
-              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center" data-design-text-token="label-sm">03</span>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Sustainability</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Systems designed for long-term success.</p>
+            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center">03</span>
+              <h3 class="font-headline text-title-lg text-primary">Sustainability</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Systems designed for long-term success.</p>
             </article>
 
-            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm" data-component-id="card-principle" data-component-type="card" data-component-variant="elevated">
-              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center" data-design-text-token="label-sm">04</span>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Partnership</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Collaborative leadership support.</p>
+            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center">04</span>
+              <h3 class="font-headline text-title-lg text-primary">Partnership</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Collaborative leadership support.</p>
             </article>
 
-            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm" data-component-id="card-principle" data-component-type="card" data-component-variant="elevated">
-              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center" data-design-text-token="label-sm">05</span>
-              <h3 class="font-headline text-title-lg text-primary" data-design-text-token="title-lg">Adaptability</h3>
-              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">Solutions tailored to each organisation&#39;s environment.</p>
+            <article class="bg-surface border border-outline rounded-xl p-gutter-lg flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-primary bg-background border border-outline w-8 h-8 rounded-full flex items-center justify-center">05</span>
+              <h3 class="font-headline text-title-lg text-primary">Adaptability</h3>
+              <p class="font-body text-body-md text-on-surface-variant">Solutions tailored to each organisation&#39;s environment.</p>
             </article>
           </div>
         </div>
@@ -364,11 +494,11 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       <!-- 5. Closing Midnight Blue & Champagne Banner -->
       <section class="bg-primary-container text-on-primary-container py-12">
         <div class="max-w-4xl mx-auto px-page-margin text-center flex flex-col items-center gap-gutter-md">
-          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary-container text-balance" data-design-text-token="headline-lg">
+          <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary-container text-balance">
             Ready to strengthen your impact?
           </h2>
-          <a href="contact.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-xl py-gutter-sm bg-accent text-on-accent rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2" data-component-id="button-accent-pill" data-component-type="button" data-component-variant="secondary">
-            <span data-design-text-token="label-lg">Start a Conversation</span>
+          <a href="contact.html" class="inline-flex items-center justify-center min-h-[44px] px-gutter-xl py-gutter-sm bg-accent text-on-accent rounded-full font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-background focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2">
+            <span>Start a Conversation</span>
           </a>
         </div>
       </section>
@@ -382,33 +512,33 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
           <div class="flex items-center gap-gutter-sm">
             <img src="assets/lenity-logo-reverse.png" alt="Lenity Management Services" width="300" height="102" class="h-14 w-auto shrink-0" loading="lazy" decoding="async">
           </div>
-          <p class="font-body text-body-md text-on-primary/80 max-w-sm" data-design-text-token="body-md">
+          <p class="font-body text-body-md text-on-primary/80 max-w-sm">
             Trusted international management consultancy supporting professional associations, member-governed communities, and mission-driven organisations.
           </p>
         </div>
 
         <div class="md:col-span-3 flex flex-col gap-gutter-sm">
-          <span class="font-label text-label-sm uppercase text-accent" data-design-text-token="label-sm">Navigation</span>
+          <span class="font-label text-label-sm uppercase text-accent">Navigation</span>
           <nav aria-label="Footer navigation" class="flex flex-col gap-gutter-xs">
-            <a href="index.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors" data-design-text-token="body-md">Home</a>
-            <a href="about.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors" data-design-text-token="body-md">About</a>
-            <a href="services.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors" data-design-text-token="body-md">Services</a>
-            <a href="contact.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors" data-design-text-token="body-md">Contact</a>
+            <a href="index.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors">Home</a>
+            <a href="about.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors">About</a>
+            <a href="services.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors">Services</a>
+            <a href="contact.html" class="font-body text-body-md text-on-primary/85 hover:text-on-primary transition-colors">Contact</a>
           </nav>
         </div>
 
         <div class="md:col-span-4 flex flex-col gap-gutter-sm">
-          <span class="font-label text-label-sm uppercase text-accent" data-design-text-token="label-sm">Get In Touch</span>
-          <a href="mailto:laura@lenitymanagement.com" class="font-body text-body-md text-on-primary/90 hover:text-on-primary underline underline-offset-4" data-design-text-token="body-md">
+          <span class="font-label text-label-sm uppercase text-accent">Get In Touch</span>
+          <a href="mailto:laura@lenitymanagement.com" class="font-body text-body-md text-on-primary/90 hover:text-on-primary underline underline-offset-4">
             laura@lenitymanagement.com
           </a>
-          <p class="font-body text-body-md text-on-primary/80" data-design-text-token="body-md">Global Operations</p>
+          <p class="font-body text-body-md text-on-primary/80">Global Operations</p>
         </div>
       </div>
 
       <div class="border-t border-primary-container">
-        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
-          <p class="font-label text-label-lg text-on-primary/75" data-design-text-token="label-lg">
+        <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-center">
+          <p class="font-label text-label-lg text-on-primary/75 text-center">
             © 2026 Lenity Management. All rights reserved.
           </p>
         </div>

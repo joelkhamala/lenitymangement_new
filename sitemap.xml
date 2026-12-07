@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://lenitymanagement.com/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/board-meeting-presentation.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/community-group-discussion.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/reviewing-governance-documents.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/residential-community-street.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lenitymanagement.com/about.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/boardroom-leader-presenting.jpg</image:loc></image:image>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/signing-documents.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lenitymanagement.com/services.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/pen-and-notebook.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://lenitymanagement.com/contact.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <image:image><image:loc>https://lenitymanagement.com/assets/images/conference-room.jpg</image:loc></image:image>
+  </url>
+</urlset>
