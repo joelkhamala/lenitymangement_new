@@ -1,0 +1,5 @@
+# Not uploaded to Vercel. vendor/ is rebuilt by the vercel-php runtime (composer install).
+/vendor
+/storage
+/.claude
+/includes/config.local.php

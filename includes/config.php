@@ -24,7 +24,8 @@ $defaults = [
         'from'      => 'laura@lenitymanagement.com',
         'from_name' => 'Lenity Management Website',
 
-        // 'mail' = PHP mail() via the host's mail server (most shared hosting)
+        // 'mail' = PHP mail() via the host's mail server (most shared hosting;
+        //          not available on Vercel, where 'smtp' is used instead)
         // 'smtp' = authenticated SMTP (recommended: Google Workspace, Microsoft 365, cPanel mailbox)
         // 'log'  = write messages to storage/mail/ instead of sending (local development only)
         'transport' => 'mail',
@@ -45,6 +46,11 @@ $defaults = [
         'window' => 900, // seconds
     ],
 ];
+
+// Vercel functions have no local mail server, so PHP mail() cannot work there.
+if (getenv('VERCEL')) {
+    $defaults['mail']['transport'] = 'smtp';
+}
 
 $local = __DIR__ . '/config.local.php';
 $overrides = is_file($local) ? require $local : [];
