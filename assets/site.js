@@ -5,6 +5,20 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
+  /* ---------- Page loader: hold at least ~1.1s so the mark can draw, then fade ---------- */
+  const root = document.documentElement, loader = $('#loader');
+  if (loader && root.classList.contains('is-loading')) {
+    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const minShow = reduced ? 300 : 1100, t0 = performance.now();
+    const hide = () => {
+      setTimeout(() => {
+        loader.classList.add('out'); root.classList.remove('is-loading');
+        try { sessionStorage.setItem('lenity-seen', '1'); } catch (_) {}
+      }, Math.max(0, minShow - (performance.now() - t0)));
+    };
+    if (document.readyState === 'complete') hide(); else addEventListener('load', hide, { once: true });
+  }
+
   /* ---------- Footer year ---------- */
   $$('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 

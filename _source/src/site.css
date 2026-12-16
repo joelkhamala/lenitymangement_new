@@ -100,6 +100,25 @@ h3{font-size:1.25rem;line-height:1.3;letter-spacing:-.01em}
 .fig.ruled .frame{border-top:2px solid var(--gold)}
 
 /* =====================================================================
+   PAGE LOADER — first page of a visit only; never shown without JavaScript
+   ===================================================================== */
+.loader{display:none}
+html.is-loading{overflow:hidden}
+html.is-loading .loader,.loader.out{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:var(--navy)}
+.loader.out{opacity:0;visibility:hidden;transition:opacity 420ms cubic-bezier(.2,0,0,1),visibility 0s 420ms}
+.loader-mark{display:flex;flex-direction:column;align-items:center;color:#fff;line-height:1}
+.loader-mark svg{width:168px;height:23px;margin-bottom:2px;overflow:visible}
+.loader-mark path{stroke-dasharray:120;stroke-dashoffset:120;animation:ld-draw 900ms cubic-bezier(.65,0,.35,1) 100ms forwards}
+.loader-mark b{font:600 40px/1 Georgia,'Times New Roman',serif;letter-spacing:.1em;opacity:0;transform:translateY(6px);animation:ld-rise 600ms cubic-bezier(.2,0,0,1) 450ms forwards}
+.loader-mark small{margin-top:10px;font:700 10px/1 var(--hd);letter-spacing:.32em;color:var(--gold);opacity:0;animation:ld-rise 600ms cubic-bezier(.2,0,0,1) 650ms forwards}
+.loader-bar{position:relative;display:block;width:120px;height:1px;margin-top:34px;background:rgba(255,255,255,.18);overflow:hidden}
+.loader-bar i{position:absolute;inset:0;background:var(--gold);transform:scaleX(0);transform-origin:left;animation:ld-bar 1.4s cubic-bezier(.4,0,.2,1) 200ms forwards}
+@keyframes ld-draw{to{stroke-dashoffset:0}}
+@keyframes ld-rise{to{opacity:1;transform:none}}
+@keyframes ld-bar{0%{transform:scaleX(0)}70%{transform:scaleX(.85)}100%{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.loader-mark path{stroke-dashoffset:0}.loader-mark b,.loader-mark small{opacity:1;transform:none}.loader-bar{display:none}}
+
+/* =====================================================================
    HEADER & NAVIGATION
    ===================================================================== */
 .util{background:var(--navy-deep);color:var(--on-dark-muted);font:600 12px/1 var(--hd);letter-spacing:.02em}

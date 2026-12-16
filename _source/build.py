@@ -119,6 +119,8 @@ def fig(key, ratio='r-land', cap=None, cls='', eager=False, w=1200, h=675):
     capt = f'<figcaption>{cap}</figcaption>' if cap else ''
     return f'<figure class="fig {cls}"><div class="frame {ratio}"><img src="{src}" alt="{e(alt)}" width="{w}" height="{h}" {load}></div>{capt}</figure>'
 
+LOADER_JS = """<script>(function(){var d=document.documentElement,s=0;try{s=sessionStorage.getItem('lenity-seen')}catch(e){}if(!s){d.classList.add('is-loading');setTimeout(function(){d.classList.remove('is-loading')},5000)}})();</script>"""  # first visit only; 5s safety release if site.js fails
+
 LOGO = '<svg viewBox="0 0 118 16" aria-hidden="true"><path d="M4 14 C 34 1, 84 -1, 116 9" fill="none" stroke="#C6A66A" stroke-width="3" stroke-linecap="round"/></svg><b>LENITY</b><small>MANAGEMENT SERVICES</small>'
 
 # --------------------------------------------------------------------------- shell
@@ -166,12 +168,20 @@ def shell(file, title, desc, body, current, routes=True, jsonld=None):
 <meta property="og:image" content="{DOMAIN}images/hero-conference.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23102C40'/%3E%3Cpath d='M6 12 C 13 7, 21 7, 27 10' fill='none' stroke='%23C6A66A' stroke-width='2.2' stroke-linecap='round'/%3E%3Ctext x='16' y='26' font-family='Georgia,serif' font-size='13' fill='white' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+{LOADER_JS}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Open+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 {ld}</head>
 <body>
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-mark">
+    <svg viewBox="0 0 118 16"><path d="M4 14 C 34 1, 84 -1, 116 9" fill="none" stroke="#C6A66A" stroke-width="3" stroke-linecap="round"/></svg>
+    <b>LENITY</b><small>MANAGEMENT SERVICES</small>
+    <span class="loader-bar"><i></i></span>
+  </div>
+</div>
 <a class="skip" href="#main">Skip to content</a>
 <div class="util"><div class="w">
   <span class="regions">United States<i>·</i>Africa<i>·</i>International</span>
