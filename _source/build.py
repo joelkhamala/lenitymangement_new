@@ -35,9 +35,9 @@ S = [
  dict(id='conference-management', t='Professional Conference Organization', short='Conference Organization', k='Division 02 · PCO', img='conference',
   s='End-to-end planning and delivery of international conferences, congresses and exhibitions.',
   lead='End-to-end management of international conferences, congresses, exhibitions, annual meetings and institutional forums.',
-  body='From the bid to host through registration, programme, speakers, exhibition and on-site logistics, we manage the whole event cycle — including professional conference organization in Kenya with our proposed Nairobi partner.',
+  body='From the bid to host through registration, programme, speakers, exhibition and on-site logistics, we manage the whole event cycle — including conferences in Kenya, delivered with our prospective Nairobi partner.',
   o=['Conference bidding and feasibility','Delegate registration management','Scientific and abstract programs','Speaker management','Exhibitions and floor-plan logistics','Audiovisual production','On-site venue and protocol logistics'],
-  f='International associations, medical societies and institutions planning congresses and annual meetings — including professional conference organization in Kenya with our proposed Nairobi partner.',
+  f='International associations, medical societies and institutions planning congresses and annual meetings — including conferences in Kenya, delivered with our prospective Nairobi partner.',
   aud='Associations, institutions, international bodies',
   v='Coordinated congress delivery from the first destination bid through programme execution and post-event reporting — with one accountable organizer.',
   cta=('bid','Conference Bidding Support'), ask='Planning a congress or a bid?', askp='Share the event, likely dates and host-city ambitions. We will outline how we would approach it.',
@@ -79,7 +79,7 @@ S = [
   o=['Multi-year strategic planning','Organizational development','African market entry advisory','Board and governance review','Stakeholder mapping and engagement','Operational improvement'],
   f='Boards of directors, government agencies, development institutions and organizations entering African markets or restructuring operations.',
   aud='Boards, institutions, government agencies',
-  v='Board-level advice grounded in practical, cross-continental delivery — not theoretical reports.',
+  v='Practical advice from people who run organizations, not just write reports about them.',
   cta=('consult','Schedule an Advisory Consultation'), ask='Facing a strategic decision?', askp='Tell us about the challenge and the timeline your board or leadership is working to.',
   seo='Institutional Management Consulting Africa'),
 ]
@@ -113,7 +113,7 @@ def c(kind, service=None):
 def pad(i): return f'{i:02d}'
 AR = '<span class="ar" aria-hidden="true">→</span>'
 
-def fig(key, ratio='r-land', cap='Illustrative photography', cls='', eager=False, w=1200, h=675):
+def fig(key, ratio='r-land', cap=None, cls='', eager=False, w=1200, h=675):
     src, alt = IMG[key]
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     capt = f'<figcaption>{cap}</figcaption>' if cap else ''
@@ -207,7 +207,7 @@ def shell(file, title, desc, body, current, routes=True, jsonld=None):
     <nav aria-labelledby="ftC"><h2 id="ftC">Company</h2><ul><li><a href="about.html">About Us</a></li><li><a href="industries.html">Industries We Serve</a></li><li><a href="africa-solutions.html">Africa Solutions</a></li><li><a href="partnerships.html">Strategic Partnerships</a></li><li><a href="experience.html">Our Experience</a></li><li><a href="insights.html">Insights</a></li></ul></nav>
     <nav aria-labelledby="ftW"><h2 id="ftW">Work With Us</h2><ul><li><a href="{c('proposal')}">Request a Proposal</a></li><li><a href="{c('rfp')}">Submit an RFP</a></li><li><a href="{c('consult')}">Schedule a Consultation</a></li><li><a href="{c('profile')}">Request Company Profile</a></li><li><a href="{c('partner')}">Become a Strategic Partner</a></li><li><a href="contact.html">Contact Us</a></li></ul></nav>
   </div>
-  <div class="ft-legal"><div class="w"><span>© <span data-year>2026</span> Lenity Management Services</span><span>United States | Africa | International · Photography is illustrative</span></div></div>
+  <div class="ft-legal"><div class="w"><span>© <span data-year>2026</span> Lenity Management Services</span><span>United States | Africa | International</span></div></div>
 </footer>
 <script src="assets/site.js" defer></script>
 </body>
@@ -251,12 +251,12 @@ pages['index.html'] = ('Lenity Management Services | Global Association & Confer
       </div>
       <p class="aside">Prefer to talk first? <a class="inline-link" href="{c('consult')}">Schedule a consultation</a></p>
     </div>
-    {fig('hero', 'r-hero', 'Illustrative photography', 'ruled', eager=True, w=1400, h=800)}
+    {fig('hero', 'r-hero', None, 'ruled', eager=True, w=1400, h=800)}
   </div>
   <div class="corridor"><div class="w">
     <div class="node"><b>United States</b><span>Association &amp; institutional management, governance and business development</span></div>
     <div class="bridge" aria-hidden="true"><i></i><i></i></div>
-    <div class="node r"><b>Nairobi, Kenya</b><span>African delivery with our proposed strategic partner, Global Digital Centre</span></div>
+    <div class="node r"><b>Nairobi, Kenya</b><span>Delivery across Africa with Global Digital Centre, our prospective partner</span></div>
   </div></div>
 </section>
 
@@ -282,7 +282,7 @@ pages['index.html'] = ('Lenity Management Services | Global Association & Confer
   <div class="w">
     <div class="sec-head">
       <div><p class="eyebrow">Our core services</p><h2 id="divH">Six Specialized Divisions</h2></div>
-      <p class="lead">Engaged individually or as one coordinated international mandate.</p>
+      <p class="lead">Work with us on one, or bring us in for all six.</p>
     </div>
     <div class="dossier" data-dossier>
       <aside class="preview" aria-label="Selected division">
@@ -308,9 +308,9 @@ pages['index.html'] = ('Lenity Management Services | Global Association & Confer
 
 <section class="sec bg-navy dark afx" aria-labelledby="afxH">
   <div class="w g-5-7 ai-c">
-    <div class="afx-fig">{fig('nairobi', 'r-city', 'Nairobi, Kenya — illustrative photography', w=1000, h=600)}</div>
+    <div class="afx-fig">{fig('nairobi', 'r-city', 'Nairobi, Kenya', w=1000, h=600)}</div>
     <div>
-      <p class="eyebrow">Flagship · Lenity Africa Solutions</p>
+      <p class="eyebrow">Africa Solutions</p>
       <h2 id="afxH">Connecting Global Organizations with Africa</h2>
       <p>Africa presents significant opportunities for international collaboration, professional development, institutional growth and business expansion. Lenity helps organizations establish a credible regional presence — without the overhead of building a permanent office.</p>
       <ul class="clist">{''.join(f'<li><span class="num">{pad(i+1)}</span>{e(a[0])}</li>' for i, a in enumerate(AF))}</ul>
@@ -328,13 +328,13 @@ pages['index.html'] = ('Lenity Management Services | Global Association & Confer
       <p class="eyebrow">Strategic partnership</p>
       <h2 id="allyH">Global Expertise. African Execution.</h2>
       <div class="lockup" role="img" aria-label="Lenity and GDC"><b>LENITY</b><i>×</i><b>GDC</b></div>
-      <p class="status">Proposed alliance · subject to formal approval</p>
-      <p style="margin-top:22px">Our proposed alliance with Global Digital Centre (GDC) in Nairobi pairs international association management with African event production and communications. Lenity remains an independent company.</p>
+      <p class="status">Partnership being finalized</p>
+      <p style="margin-top:22px">We're finalizing a partnership with Global Digital Centre (GDC) in Nairobi. It would pair our association and conference management with GDC's event production and communications on the ground. Lenity remains an independent company.</p>
       <a class="tlink" href="partnerships.html">About the partnership {AR}</a>
     </div>
     <dl class="drows ruled">
-      <div><dt class="term">Lenity Management Services<small>United States · independent firm</small></dt><dd style="margin:0"><p>Organizational leadership, association management, governance, membership development, institutional administration, sponsorship and international business development.</p></dd></div>
-      <div><dt class="term">Global Digital Centre<small>Nairobi, Kenya · proposed partner</small></dt><dd style="margin:0"><p>Event management, audiovisual production, strategic communications, marketing, branding, exhibition support and interpretation services.</p></dd></div>
+      <div><dt class="term">Lenity Management Services<small>United States</small></dt><dd style="margin:0"><p>Organizational leadership, association management, governance, membership development, institutional administration, sponsorship and international business development.</p></dd></div>
+      <div><dt class="term">Global Digital Centre<small>Nairobi, Kenya</small></dt><dd style="margin:0"><p>Event management, audiovisual production, strategic communications, marketing, branding, exhibition support and interpretation services.</p></dd></div>
       <div><dt class="term">Together<small>One coordinated approach</small></dt><dd style="margin:0"><p>International conferences, regional secretariat services, stakeholder engagement and African operational support — through one accountable point of contact.</p></dd></div>
     </dl>
   </div>
@@ -366,13 +366,13 @@ pages['index.html'] = ('Lenity Management Services | Global Association & Confer
 # =========================================================================== ABOUT
 pages['about.html'] = ('About Us | International Association Management Company',
  'Background, leadership, mission and cross-continental capabilities of Lenity Management Services across the United States and Africa.',
- mast([(None, 'About Us')], 'An international management company built for institutional trust.',
+ mast([(None, 'About Us')], 'An international management company.',
       'Lenity serves boards, societies and institutions that operate across borders — and need one accountable partner to manage their organization, their meetings and their growth into new markets.', 'About Lenity') + f'''
 <section class="sec" aria-labelledby="whoH">
   <div class="w g-7-5 ai-s">
     <div>
       <p class="eyebrow">Who we are</p>
-      <h2 id="whoH" style="margin-bottom:28px">Operating at the intersection of governance, congresses and regional delivery.</h2>
+      <h2 id="whoH" style="margin-bottom:28px">Associations, conferences and Africa, under one roof.</h2>
       <p class="lead lead-ink">Lenity Management Services is an international management and consulting firm providing integrated association management, professional conference organization, institutional administration and strategic business solutions.</p>
       <p>Rather than separating organizational administration from international event delivery, we bring three complementary disciplines together under one independent company: Association Management (AMC), Professional Conference Organization (PCO), and MICE and Institutional Solutions.</p>
       <p>This lets international associations, medical societies, government agencies and development bodies engage one accountable partner for their governance, their flagship congresses and their expansion into African markets.</p>
@@ -382,7 +382,7 @@ pages['about.html'] = ('About Us | International Association Management Company'
       <h3 id="footH" class="sr">Geographic footprint</h3>
       <dl class="drows" style="margin:0">
         <div style="grid-template-columns:1fr;padding:18px 0;border-bottom:1px solid var(--hairline)"><dt class="term">United States<small>Tampa, Florida</small></dt><dd style="margin:0"><p>Association management, board governance, financial administration and professional society operations.</p></dd></div>
-        <div style="grid-template-columns:1fr;padding:18px 0;border-bottom:1px solid var(--hairline)"><dt class="term">East Africa<small>Nairobi, Kenya</small></dt><dd style="margin:0"><p>Regional secretariat and conference delivery, coordinated with proposed strategic partner Global Digital Centre (GDC), subject to formal approval.</p></dd></div>
+        <div style="grid-template-columns:1fr;padding:18px 0;border-bottom:1px solid var(--hairline)"><dt class="term">East Africa<small>Nairobi, Kenya</small></dt><dd style="margin:0"><p>Regional secretariat and conference delivery, working with Global Digital Centre (GDC), our prospective partner in Nairobi.</p></dd></div>
         <div style="grid-template-columns:1fr;padding:18px 0 0"><dt class="term">International<small>Clients and members</small></dt><dd style="margin:0"><p>Congress bidding, chapter development and member support across continents.</p></dd></div>
       </dl>
     </aside>
@@ -424,12 +424,12 @@ pages['about.html'] = ('About Us | International Association Management Company'
 
 <section class="sec bg-grey" aria-labelledby="delH">
   <div class="w">
-    <div class="sec-head"><div><p class="eyebrow">How engagements are delivered</p><h2 id="delH">Executive accountability, cross-continental delivery.</h2></div>
+    <div class="sec-head"><div><p class="eyebrow">How engagements are delivered</p><h2 id="delH">How we deliver our work.</h2></div>
     <p class="lead">Every engagement is led by Lenity's principal, with delivery organized around three areas of practice.</p></div>
     <ul class="matrix">
       <li><span class="num">01 · United States</span><h3>Association &amp; Governance</h3><p>Executive director services, board preparation, bylaws and committee support, financial administration and community management.</p></li>
       <li><span class="num">02 · International</span><h3>Conference &amp; PCO Delivery</h3><p>Congress bidding, scientific program coordination, speaker and registration management, exhibition sales and sponsor fulfilment.</p></li>
-      <li><span class="num" style="color:var(--teal)">03 · Nairobi · proposed alliance</span><h3>East Africa Delivery</h3><p>Coordinated with Global Digital Centre (GDC), subject to formal approval — audiovisual production, interpretation, communications and on-site logistics.</p></li>
+      <li><span class="num" style="color:var(--teal)">03 · Nairobi</span><h3>East Africa Delivery</h3><p>With Global Digital Centre (GDC), our prospective Nairobi partner: audiovisual production, interpretation, communications and on-site logistics.</p></li>
     </ul>
   </div>
 </section>
@@ -443,7 +443,7 @@ pages['about.html'] = ('About Us | International Association Management Company'
       <div class="ctas" style="margin-top:28px"><a class="btn btn-navy" href="{c('profile')}">Request Company Profile {AR}</a><a class="btn btn-line" href="experience.html">View Sector Experience</a></div>
     </div>
     <dl class="drows ruled">
-      <div><dt class="term">Independent corporate identity</dt><dd style="margin:0"><p>Lenity operates as an independent U.S. management firm. Proposed regional alliances are clearly disclosed and attributed.</p></dd></div>
+      <div><dt class="term">Independent corporate identity</dt><dd style="margin:0"><p>Lenity is an independent U.S. management firm. We are clear about who we partner with and who does what.</p></dd></div>
       <div><dt class="term">Sector experience</dt><dd style="margin:0"><p>Experience serving state and local legal associations in Florida, global medical and education associations, chambers of commerce and international sports associations.</p></dd></div>
       <div><dt class="term">Transparent financial stewardship</dt><dd style="margin:0"><p>Structured board reporting and transparent financial administration for association and event budgets.</p></dd></div>
       <div><dt class="term">Procurement &amp; RFP readiness</dt><dd style="margin:0"><p>Company profile, capability statement and client references provided on request for vendor evaluations.</p></dd></div>
@@ -479,7 +479,7 @@ pages['services.html'] = ('Our Services | Association, Conference & Institutiona
 <section class="mast dark"><div class="w" style="grid-template-columns:1fr;align-items:start">
   <div><nav class="crumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span aria-current="page">Our Services</span></nav>
   <div class="g-7-5 ai-e" style="gap:24px clamp(36px,6vw,96px)"><h1>Six specialized management &amp; advisory divisions.</h1>
-  <p class="lead">Association management, international conferences, MICE, regional secretariat, revenue development and institutional consulting — engaged individually or as one integrated mandate.</p></div></div>
+  <p class="lead">Association management, international conferences, MICE, regional secretariat, revenue development and institutional consulting — on their own or together.</p></div></div>
   <nav class="jump" aria-label="Jump to a division" style="margin-top:clamp(40px,5vw,64px)">{jump}</nav>
 </div></section>
 {divs}
@@ -511,7 +511,7 @@ for i, s in enumerate(S):
     <h1 style="margin-bottom:22px">{e(s['t'])}</h1>
     <p class="lead" style="max-width:56ch">{e(s['lead'])}</p>
   </div>
-  {fig(s['img'], 'r-wide', 'Illustrative photography', 'ruled', eager=True, w=1200, h=400)}
+  {fig(s['img'], 'r-wide', None, 'ruled', eager=True, w=1200, h=400)}
 </div></section>
 <section class="sec"><div class="w sd-body">
   <div>
@@ -564,12 +564,12 @@ pages['africa-solutions.html'] = ('Africa Solutions | Africa Regional Secretaria
       <a class="btn btn-ghost" href="{c('bid')}">Conference Bidding Support</a>
     </div>
   </div>
-  {fig('nairobi', 'r-city', 'Nairobi, Kenya — illustrative photography', 'ruled', eager=True, w=1000, h=600)}
+  {fig('nairobi', 'r-city', 'Nairobi, Kenya', 'ruled', eager=True, w=1000, h=600)}
 </div></section>
 
 <section class="sec" aria-labelledby="capH"><div class="w">
   <div class="sec-head"><div><p class="eyebrow">Regional capabilities</p><h2 id="capH">How We Support Your Presence in Africa</h2></div>
-  <p class="lead">Regional representation, conference management, strategic partnerships and institutional support — coordinated from Nairobi with our proposed partner, Global Digital Centre (GDC).</p></div>
+  <p class="lead">Regional representation, conference management, strategic partnerships and institutional support — coordinated from Nairobi with Global Digital Centre (GDC), our prospective partner.</p></div>
   <ul class="nlist border-top">{''.join(f'<li><span class="num">{pad(i+1)}</span><div><h3>{e(a[0])}</h3><p>{e(a[1])}</p></div></li>' for i, a in enumerate(AF))}</ul>
 </div></section>
 
@@ -597,10 +597,10 @@ pages['africa-solutions.html'] = ('Africa Solutions | Africa Regional Secretaria
 </div></section>
 
 <section class="sec bg-grey" aria-labelledby="gdcH"><div class="w g-5-7 ai-s">
-  <div><p class="eyebrow">Proposed African delivery partner</p><h2 id="gdcH">Lenity × Global Digital Centre</h2></div>
+  <div><p class="eyebrow">Our partner in Nairobi</p><h2 id="gdcH">Lenity × Global Digital Centre</h2></div>
   <div>
-    <p class="status">Proposed alliance · subject to formal approval</p>
-    <p class="lead lead-ink" style="margin-top:22px">Lenity Management Services retains its independent U.S. corporate identity, working with Global Digital Centre (GDC) in Nairobi, Kenya as a proposed strategic African delivery partner.</p>
+    <p class="status">Partnership being finalized</p>
+    <p class="lead lead-ink" style="margin-top:22px">We're finalizing a partnership with Global Digital Centre (GDC) in Nairobi, Kenya, to deliver our work in Africa. Lenity stays an independent U.S. company.</p>
     <p>Lenity directs association governance, international strategy and sponsorship development; GDC provides Nairobi-based event production, audiovisual services, interpretation, branding and strategic communications.</p>
     <a class="tlink" href="partnerships.html">View strategic partnerships {AR}</a>
   </div>
@@ -608,17 +608,17 @@ pages['africa-solutions.html'] = ('Africa Solutions | Africa Regional Secretaria
 
 # =========================================================================== PARTNERSHIPS
 pages['partnerships.html'] = ('Strategic Partnerships | International Conference Management Africa | Lenity',
- 'The proposed Lenity × Global Digital Centre alliance: international association management combined with Nairobi-based event production and communications.',
+ 'Lenity and Global Digital Centre (GDC): international association management combined with event production and communications in Nairobi.',
  mast([(None, 'Strategic Partnerships')], 'Global Expertise. African Execution.', 'Lenity Management Services believes that meaningful international growth is built through strong, complementary partnerships.', 'Strategic partnerships') + f'''
 <section class="sec" aria-labelledby="pairH"><div class="w">
   <div class="sec-head">
-    <div><h2 id="pairH" class="sr">Lenity Management Services and Global Digital Centre</h2><div class="lockup" role="img" aria-label="Lenity and GDC" style="margin-top:0"><b>LENITY</b><i>×</i><b>GDC</b></div><p class="status">Proposed alliance · subject to formal approval</p></div>
-    <p class="lead">United States | Nairobi, Kenya. Our proposed alliance with Global Digital Centre brings together international association management, institutional strategy, conference management, event production and strategic communications.</p>
+    <div><h2 id="pairH" class="sr">Lenity Management Services and Global Digital Centre</h2><div class="lockup" role="img" aria-label="Lenity and GDC" style="margin-top:0"><b>LENITY</b><i>×</i><b>GDC</b></div><p class="status">Partnership being finalized</p></div>
+    <p class="lead">United States | Nairobi, Kenya. We're finalizing a partnership with Global Digital Centre that would bring together international association management, institutional strategy, conference management, event production and strategic communications.</p>
   </div>
   <div class="pair">
-    <article><span class="label">United States · independent firm</span><h3>Lenity Management Services</h3><p>Provides the organizational leadership and the client relationship.</p>
+    <article><span class="label">United States</span><h3>Lenity Management Services</h3><p>Provides the organizational leadership and the client relationship.</p>
       <ul class="ticks"><li>Organizational leadership</li><li>Association management and governance</li><li>Membership development</li><li>Institutional administration</li><li>Sponsorship development</li><li>International business development</li></ul></article>
-    <article><span class="label">Nairobi, Kenya · proposed delivery partner</span><h3>Global Digital Centre (GDC)</h3><p>Would provide African production, communications and operational delivery.</p>
+    <article><span class="label">Nairobi, Kenya</span><h3>Global Digital Centre (GDC)</h3><p>Would provide African production, communications and operational delivery.</p>
       <ul class="ticks"><li>Event management</li><li>Audiovisual production</li><li>Strategic communications and marketing</li><li>Branding</li><li>Exhibition support</li><li>Interpretation services</li></ul></article>
   </div>
 </div></section>
@@ -633,9 +633,9 @@ pages['partnerships.html'] = ('Strategic Partnerships | International Conference
   <div>
     <p class="lead lead-ink">Discover how our combined expertise can support your organization's next conference, regional expansion or institutional development initiative.</p>
     <div class="ctas" style="margin:30px 0 52px"><a class="btn btn-gold" href="{c('partner')}">Become a Strategic Partner {AR}</a><a class="btn btn-line" href="{c('capability')}">Request Capability Statement</a></div>
-    <div class="disclosure"><span class="status">Disclosure</span><div>
-      <p>The Lenity × GDC alliance is <strong style="color:var(--ink)">proposed</strong> and subject to formal approval. Lenity Management Services retains its independent corporate identity.</p>
-      <p>GDC's previous projects, client work and photography belong to GDC and are attributed to GDC. They are not presented on this website as Lenity's work.</p></div></div>
+    <div class="disclosure"><span class="status">Please note</span><div>
+      <p>Our partnership with GDC is still being finalized. Lenity is, and will remain, an independent company.</p>
+      <p>GDC's past projects and photos are GDC's own work, and we don't show them as ours.</p></div></div>
   </div>
 </div></section>''', 'partnerships.html', [ORG_LD, crumb_ld([('partnerships.html','Strategic Partnerships')])])
 
@@ -668,11 +668,11 @@ pages['insights.html'] = ('Insights | Industry Intelligence & Conference Opportu
  'Perspectives on association governance, international meetings and doing business in Africa.',
  mast([(None, 'Insights')], 'Industry intelligence &amp; conference opportunities.', 'Perspectives on association governance, international meetings and doing business in Africa.') + f'''
 <section class="sec" aria-labelledby="insH"><div class="w">
-  <div class="sec-head"><div><p class="eyebrow">Upcoming briefings</p><h2 id="insH">Publishing soon.</h2></div></div>
+  <div class="sec-head"><div><p class="eyebrow">Coming soon</p><h2 id="insH">What we're writing.</h2></div></div>
   <div class="feature">
     <article class="brief lead-brief">
       {fig('conference', 'r-wide', None, w=1200, h=400)}
-      <div class="body"><span class="label" style="color:var(--teal)">Conferences · Featured briefing</span><h2>Bidding to host your international congress in Africa</h2>
+      <div class="body"><span class="label" style="color:var(--teal)">Conferences</span><h2>Bidding to host your international congress in Africa</h2>
       <p>What international associations and medical societies should evaluate when preparing host-city bids, assessing venue capacity and engaging regional stakeholders in East Africa.</p><span class="tag">Forthcoming</span></div>
     </article>
     <div>
@@ -725,9 +725,9 @@ pages['contact.html'] = ('Contact Us | Request a Proposal or Submit an RFP | Len
       <div class="fm-foot"><button class="btn btn-gold" type="submit" id="fBtn">Prepare Request</button><p>Prepares an email to {EMAIL}. Nothing is sent automatically.</p></div>
     </form>
     <div class="done" id="done" tabindex="-1" aria-labelledby="doneH" hidden>
-      <p class="eyebrow">Almost done</p>
-      <h2 id="doneH">Your request is ready — it has not been sent yet.</h2>
-      <p>Online submission is not yet connected. To reach us, send the request below from your email app, or copy it into an email to <strong style="color:var(--ink)">{EMAIL}</strong>.</p>
+      <p class="eyebrow">One last step</p>
+      <h2 id="doneH">Your request is ready to send.</h2>
+      <p>Our online form isn't connected yet, so nothing has been sent. Open it in your email app, or copy it into an email to <strong style="color:var(--ink)">{EMAIL}</strong>.</p>
       <label class="sr" for="doneTx">Your prepared request</label>
       <textarea id="doneTx" readonly></textarea>
       <div class="ctas"><a class="btn btn-gold" id="mailB" href="mailto:{EMAIL}">Open in Email App {AR}</a><button class="btn btn-line" id="copyB" type="button">Copy Request</button><button class="btn-plain" id="againB" type="button">Edit or start again</button></div>

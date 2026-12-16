@@ -131,7 +131,7 @@
       const addr = el.value.trim();
       const href = `mailto:${EMAIL}?subject=${encodeURIComponent('Newsletter subscription')}&body=${encodeURIComponent('Please add ' + addr + ' to the Lenity newsletter.')}`;
       const wrap = $('#nlWrap');
-      wrap.innerHTML = `<p tabindex="-1" id="nlDone" style="margin:0"><strong style="color:var(--ink);font-family:var(--hd)">Almost there.</strong> Our mailing list is not automated yet, so nothing has been submitted. <a class="inline-link" href="${href}">Email us to subscribe</a>.</p>`;
+      wrap.innerHTML = `<p tabindex="-1" id="nlDone" style="margin:0"><strong style="color:var(--ink);font-family:var(--hd)">Thanks.</strong> Our mailing list isn't automated yet, so please <a class="inline-link" href="${href}">send us a quick email</a> and we'll add you.</p>`;
       $('#nlDone').focus();
     });
   }
